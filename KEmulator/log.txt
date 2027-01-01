@@ -1,0 +1,120 @@
+KEmulator Lite v0.9.7 Running...
+Get classes from C:\Users\Damien\Documents\ratchet_mobile_tas\KEmulator\game\Going_Mobile_Series_60.jar
+Get class g
+Get class b
+Get class f
+Get class j
+Get class a
+Get class e
+Get class i
+Get class ratchetandclank
+Get class d
+Get class h
+Get class c
+Custom.jar.getResourceStream: /icon.png (6381)
+Launch MIDlet class: ratchetandclank
+openRecordStore RANDCSm
+openRecordStore RANDCSm
+getRecord RANDCSm_4
+Custom.jar.getResourceStream: death.wav (3761)
+Custom.jar.getResourceStream: bubble.wav (6387)
+Custom.jar.getResourceStream: shoot.wav (1929)
+Custom.jar.getResourceStream: msound.wav (6936)
+Custom.jar.getResourceStream: box.wav (3971)
+Custom.jar.getResourceStream: menu.mid (6443)
+Custom.jar.getResourceStream: txt_en.txt (13407)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /intro_handheld.png (635)
+Custom.jar.getResourceStream: /intro_ratchet.png (38513)
+Custom.jar.getResourceStream: f3.v (1778)
+Custom.jar.getResourceStream: f4.v (1878)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /en_disdro.png (1056)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /en_micbot.png (1978)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /en_patbot.png (3298)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /en_turret.png (837)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /en_boar.png (717)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /arrows.png (265)
+Custom.jar.getResourceStream: /prtrts.png (2706)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /hud.png (319)
+Custom.jar.getResourceStream: /energy.png (363)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /wpnhud.png (3419)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /menuhl.png (291)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /diabox.png (1224)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /bltctr.png (170)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /icons.png (1197)
+Custom.jar.getResourceStream: /icons2.png (4271)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /doors.png (1051)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /explod.png (979)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /box.png (2154)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /weapon.png (1289)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /bolts.png (1478)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /pltfrm.png (590)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /strtpt.png (571)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /cnnbse.png (2261)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /cnnprj.png (153)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /cnnbrl.png (1374)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /maxmil.png (935)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /mpicns.png (3631)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /flmbot.png (449)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /wpnmnu.png (10829)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /spike.png (283)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /payola.png (224)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /bncbot.png (712)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /menuhd.png (971)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /ratcht.png (6590)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /bg_menu.png (3311)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: player.bin (58)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: enemy.bin (149)
+Custom.jar.getResourceStream: enemy_spr_box.bin (40)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: /intro_publisher.png (3940)
+Custom.jar.getResourceStream: mapData.txt (1063)
+openRecordStore RANDCSm
+getRecord RANDCSm_1
+openRecordStore RANDCSm
+getRecord RANDCSm_2
+openRecordStore RANDCSm
+getRecord RANDCSm_3
+openRecordStore RANDCSm
+getRecord RANDCSm_1
+Custom.jar.getResourceStream: /bg_agclnk.png (8621)
+Custom.jar.getResourceStream: level1.bin (3024)
+openRecordStore RANDCSm
+Notify Destroyed
+Exiting Emulator
